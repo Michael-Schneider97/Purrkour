@@ -122,6 +122,7 @@ func _unhandled_input(event):
 				drag_current = get_global_mouse_position()
 
 				set_physics_process(false)
+				_update_trajectory()
 				trajectory_line.show()
 
 				# Idle while aiming
