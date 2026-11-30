@@ -3,7 +3,7 @@
 [ext_resource type="Script" uid="uid://b41i0hnht21yu" path="res://ui/screens/main_menu/main_menu.gd" id="1_8facs"]
 [ext_resource type="AudioStream" uid="uid://bcxy3y6ufuna3" path="res://ui/screens/main_menu/main_menu_music.mp3" id="1_xvp6o"]
 [ext_resource type="Texture2D" uid="uid://d0gdwa5pafq70" path="res://ui/screens/main_menu/main_menu_background.png" id="2_xvp6o"]
-[ext_resource type="Texture2D" uid="uid://w0x2f182syyl" path="res://ui/screens/main_menu/main_menu_logo.png" id="3_xvp6o"]
+[ext_resource type="Texture2D" uid="uid://biqf8yw70h5v2" path="res://ui/screens/main_menu/purrkourlogo.png" id="4_uck36"]
 [ext_resource type="Texture2D" uid="uid://dm8l27hsd583j" path="res://ui/screens/main_menu/main_menu_button_levels.png" id="4_xvp6o"]
 [ext_resource type="Texture2D" uid="uid://cbk4d0xpw517b" path="res://ui/screens/main_menu/main_menu_button_play.png" id="6_xvp6o"]
 [ext_resource type="Texture2D" uid="uid://8tr0l7sg8nq0" path="res://ui/screens/main_menu/CONTROLbutton.png" id="7_uck36"]
@@ -76,11 +76,12 @@ expand_mode = 1
 
 [node name="LogoTexture" type="TextureRect" parent="." unique_id=685914752]
 layout_mode = 0
-offset_left = 511.0
-offset_top = -117.0
-offset_right = 1329.0
-offset_bottom = 383.0
-texture = ExtResource("3_xvp6o")
+offset_left = 600.0
+offset_top = 30.0
+offset_right = 1150.0
+offset_bottom = 237.0
+texture = ExtResource("4_uck36")
+expand_mode = 1
 
 [node name="PlayButton" type="Button" parent="." unique_id=1243375743]
 layout_mode = 0
