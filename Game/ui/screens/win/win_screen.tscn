@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://kig5uc50uhbs"]
 
 [ext_resource type="Script" uid="uid://cuqskhtmfe32g" path="res://ui/screens/win/win_screen.gd" id="1_l2arl"]
-[ext_resource type="Texture2D" uid="uid://74uo06ffraay" path="res://ui/screens/win/win_screen_design.png" id="2_6a14i"]
+[ext_resource type="Texture2D" uid="uid://c1hr504dclkjn" path="res://ui/screens/win/win_screen_design.png" id="2_6a14i"]
 
 [sub_resource type="LabelSettings" id="LabelSettings_d2rsb"]
 font_size = 64
