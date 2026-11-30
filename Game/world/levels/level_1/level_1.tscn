@@ -66,7 +66,7 @@ size = Vector2(310.75, 30.3125)
 size = Vector2(310.75, 30.3125)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ebdvq"]
-size = Vector2(260.375, 30.3125)
+size = Vector2(260.375, 19.15625)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_2ihsl"]
 size = Vector2(354.6875, 30.3125)
@@ -238,7 +238,7 @@ one_way_collision = true
 debug_color = Color(0.36862746, 0.15294118, 0.16078432, 0.8)
 
 [node name="CollisionShape2D26" type="CollisionShape2D" parent="Level/Greybox" unique_id=2007205157]
-position = Vector2(3598.8125, -514)
+position = Vector2(3598.8125, -508.42188)
 shape = SubResource("RectangleShape2D_ebdvq")
 one_way_collision = true
 debug_color = Color(0.36862746, 0.15294118, 0.16078432, 0.8)

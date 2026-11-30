@@ -63,14 +63,14 @@ size = Vector2(23.125, 178)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_awl04"]
 size = Vector2(21, 1096.25)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21xr8"]
+size = Vector2(452.49756, 58.02123)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fm2kd"]
+size = Vector2(15.604889, 224.16467)
+
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qkp2u"]
-size = Vector2(455.55255, 11.515606)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_1yocf"]
-size = Vector2(11.53459, 2.9215946)
-
-[sub_resource type="RectangleShape2D" id="RectangleShape2D_hggao"]
-size = Vector2(11.89821, 293.46753)
+size = Vector2(282.40762, 13.717648)
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_ec3le"]
 size = Vector2(11.892643, 47.021706)
@@ -3170,25 +3170,25 @@ shape = SubResource("RectangleShape2D_kdub2")
 position = Vector2(2399.5, -530.875)
 shape = SubResource("RectangleShape2D_awl04")
 
-[node name="CollisionShape2D7" type="CollisionShape2D" parent="Level/Greybox" unique_id=1188388084]
-position = Vector2(1341.0082, -1186.503)
-rotation = 1.5703963
-scale = Vector2(0.9944029, 1.8961171)
-shape = SubResource("RectangleShape2D_qkp2u")
-
-[node name="CollisionShape2D10" type="CollisionShape2D" parent="Level/Greybox" unique_id=1438735840]
-position = Vector2(1260.5082, -852.9506)
-rotation = -0.0012195747
-scale = Vector2(3.5551255, 3.5551326)
-skew = -0.0011057854
-shape = SubResource("RectangleShape2D_1yocf")
-
-[node name="CollisionShape2D9" type="CollisionShape2D" parent="Level/Greybox" unique_id=1935418818]
-position = Vector2(1245.1178, -1036.3358)
+[node name="CollisionShape2D9" type="CollisionShape2D" parent="Level/Greybox" unique_id=1281392508]
+position = Vector2(3550.0288, 100.75305)
 rotation = 3.1409829
-scale = Vector2(1.8855044, 1.8855053)
+scale = Vector2(1.8855045, 1.885505)
+skew = -0.0005530119
+shape = SubResource("RectangleShape2D_21xr8")
+
+[node name="CollisionShape2D10" type="CollisionShape2D" parent="Level/Greybox" unique_id=1194529679]
+position = Vector2(1240.5165, -990.65454)
+rotation = 3.1409829
+scale = Vector2(1.8855045, 1.8855053)
 skew = -0.0005528927
-shape = SubResource("RectangleShape2D_hggao")
+shape = SubResource("RectangleShape2D_fm2kd")
+
+[node name="CollisionShape2D7" type="CollisionShape2D" parent="Level/Greybox" unique_id=1188388084]
+position = Vector2(1340.9739, -1250.4175)
+rotation = 1.5703963
+scale = Vector2(0.9944031, 1.8961171)
+shape = SubResource("RectangleShape2D_qkp2u")
 
 [node name="CollisionShape2D8" type="CollisionShape2D" parent="Level/Greybox" unique_id=665822609]
 position = Vector2(1302.9999, -766.00006)
@@ -3282,7 +3282,8 @@ texture = ExtResource("10_oehme")
 position = Vector2(1309, -797)
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet4" unique_id=453549584]
-scale = Vector2(1.5, 1.5)
+position = Vector2(4.5, -6.0000153)
+scale = Vector2(1.453125, 1.4687505)
 texture = ExtResource("10_oehme")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1559883579]
