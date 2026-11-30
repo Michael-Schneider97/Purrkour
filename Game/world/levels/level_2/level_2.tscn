@@ -3202,7 +3202,7 @@ shape = SubResource("RectangleShape2D_khm8o")
 
 [node name="Camera2D" type="Camera2D" parent="Level" unique_id=630116170]
 limit_left = -305
-limit_top = -1201
+limit_top = -1581
 limit_bottom = 1556
 limit_smoothed = true
 position_smoothing_enabled = true
