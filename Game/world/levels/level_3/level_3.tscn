@@ -13,9 +13,31 @@
 [ext_resource type="Texture2D" uid="uid://tsfbrfy0cq88" path="res://world/levels/level_3/textures/window.png" id="9_wfc6t"]
 [ext_resource type="Texture2D" uid="uid://dl3m6ixo4vimo" path="res://world/levels/level_3/textures/brick_wall.png" id="10_2u33g"]
 [ext_resource type="AudioStream" uid="uid://cgm3qvncwt4ej" path="res://world/levels/level_3/audio/pet_rescue.mp3" id="11_2u33g"]
+[ext_resource type="Texture2D" uid="uid://bektufe3dqjgj" path="res://world/levels/level_3/textures/side_chamber.png" id="11_boky1"]
+[ext_resource type="Texture2D" uid="uid://4lisgwa477is" path="res://world/levels/level_3/textures/copper_chamber.png" id="12_q7kpi"]
+[ext_resource type="Texture2D" uid="uid://dsg8bmuqvthg" path="res://world/levels/level_3/textures/brick_ledge.png" id="13_qfv5f"]
+[ext_resource type="Texture2D" uid="uid://0ysrgum1yis8" path="res://world/levels/level_3/textures/brick_staircase.png" id="14_og6th"]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_qyg12"]
-size = Vector2(300, 32)
+size = Vector2(222, 32)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2o3no"]
+size = Vector2(180.53613, 12.068062)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6qswj"]
+size = Vector2(146.03485, 21.75)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jjoy5"]
+size = Vector2(195.5744, 4.8912334)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_fc45k"]
+size = Vector2(197, 21)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_0pdy7"]
+size = Vector2(91, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_c5uyi"]
+size = Vector2(48.5, 19)
 
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_dddgp"]
 bg_color = Color(0.6784314, 0.3529412, 0.30980393, 1)
@@ -40,28 +62,44 @@ win_screen = NodePath("UI/WinScreen")
 pause_overlay = NodePath("UI/PauseOverlay")
 metadata/_custom_type_script = "uid://bivvqtpbhph8i"
 
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1367690368]
+layer = -1
+
+[node name="ColorRect" type="ColorRect" parent="CanvasLayer" unique_id=919568171]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.3254902, 0.039215688, 0.0627451, 1)
+
 [node name="Level" type="Node2D" parent="." unique_id=1977627048]
 
 [node name="Pet1" parent="Level" unique_id=1264480536 instance=ExtResource("2_d834f")]
-position = Vector2(400, -190)
+position = Vector2(476, -473)
+rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet1" unique_id=1766869878]
 texture = ExtResource("4_28oow")
 
 [node name="Pet2" parent="Level" unique_id=1384146370 instance=ExtResource("2_d834f")]
 position = Vector2(-50, -340)
+rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet2" unique_id=452995960]
 texture = ExtResource("4_28oow")
 
 [node name="Pet3" parent="Level" unique_id=666016255 instance=ExtResource("2_d834f")]
-position = Vector2(450, -495)
+position = Vector2(550, -850)
+rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet3" unique_id=1627588348]
 texture = ExtResource("4_28oow")
 
 [node name="Pet4" parent="Level" unique_id=714213986 instance=ExtResource("2_d834f")]
 position = Vector2(-100, -645)
+rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet4" unique_id=282019396]
 texture = ExtResource("4_28oow")
@@ -77,6 +115,7 @@ remote_path_node = NodePath("../CameraTarget/Camera2D")
 [node name="StartingPlatform" type="StaticBody2D" parent="Level" unique_id=504421149]
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Level/StartingPlatform" unique_id=401979660]
+position = Vector2(-3, -4)
 shape = SubResource("RectangleShape2D_qyg12")
 
 [node name="ColorRect" type="ColorRect" parent="Level/StartingPlatform" unique_id=155097476]
@@ -104,7 +143,7 @@ scale = Vector2(0.2, 0.2)
 texture = ExtResource("4_d834f")
 
 [node name="Platform02" type="StaticBody2D" parent="Level" unique_id=525003978]
-position = Vector2(350, -150)
+position = Vector2(468, -431)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Level/Platform02" unique_id=1726807438]
 visible = false
@@ -181,7 +220,7 @@ texture = ExtResource("4_d834f")
 offset = Vector2(-200, 0)
 
 [node name="Platform04" type="StaticBody2D" parent="Level" unique_id=1655677848]
-position = Vector2(350, -450)
+position = Vector2(469, -805)
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="Level/Platform04" unique_id=224761949]
 visible = false
@@ -335,12 +374,12 @@ position = Vector2(-150, -750)
 level = 3
 
 [node name="LadderTexture01" type="Sprite2D" parent="Level" unique_id=237473633]
-position = Vector2(472, -237)
+position = Vector2(564, -520)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("8_dddgp")
 
 [node name="LadderTexture02" type="Sprite2D" parent="Level" unique_id=1541832104]
-position = Vector2(311, -538)
+position = Vector2(-137, -390)
 scale = Vector2(0.1, 0.1)
 texture = ExtResource("8_dddgp")
 
@@ -364,8 +403,140 @@ z_index = -10
 position = Vector2(199, -447)
 texture = ExtResource("10_2u33g")
 
+[node name="SideChamber" type="Sprite2D" parent="Level" unique_id=378858886]
+z_index = 1
+position = Vector2(429, -542)
+scale = Vector2(-0.13432941, 0.22902383)
+texture = ExtResource("11_boky1")
+
+[node name="CopperChamber" type="Sprite2D" parent="Level" unique_id=167270789]
+position = Vector2(549, -942)
+scale = Vector2(0.1731505, 0.27113706)
+texture = ExtResource("12_q7kpi")
+
+[node name="BrickLedge" type="Sprite2D" parent="Level" unique_id=2094023431]
+position = Vector2(413.99997, -270)
+scale = Vector2(0.11022816, 0.1584222)
+texture = ExtResource("13_qfv5f")
+
+[node name="BrickLedge2" type="Sprite2D" parent="Level" unique_id=2081335836]
+position = Vector2(242, -969.00006)
+scale = Vector2(0.11022816, 0.1584222)
+texture = ExtResource("13_qfv5f")
+
+[node name="BrickLedge3" type="Sprite2D" parent="Level" unique_id=1866245602]
+position = Vector2(166, -434.00006)
+scale = Vector2(0.053132806, 0.10758937)
+texture = ExtResource("13_qfv5f")
+
+[node name="BrickLedge4" type="Sprite2D" parent="Level" unique_id=1244720999]
+position = Vector2(77, -774.00006)
+scale = Vector2(0.053132806, 0.10758937)
+texture = ExtResource("13_qfv5f")
+
+[node name="BrickLedge5" type="Sprite2D" parent="Level" unique_id=974354160]
+position = Vector2(-102, -919.00006)
+scale = Vector2(0.053132806, 0.10758937)
+texture = ExtResource("13_qfv5f")
+
+[node name="BrickStaircase" type="Sprite2D" parent="Level" unique_id=980632140]
+position = Vector2(178, -134)
+scale = Vector2(0.12159937, 0.18378393)
+texture = ExtResource("14_og6th")
+
+[node name="BrickStaircase2" type="Sprite2D" parent="Level" unique_id=2014560720]
+position = Vector2(665, -393.00003)
+rotation = 0.008345187
+scale = Vector2(0.09817053, 0.124424644)
+texture = ExtResource("14_og6th")
+
 [node name="PetRescueSound" type="AudioStreamPlayer" parent="Level" unique_id=467004198]
 stream = ExtResource("11_2u33g")
+
+[node name="ChamberCollision" type="StaticBody2D" parent="Level" unique_id=1029947735]
+
+[node name="SideChamberCS" type="CollisionShape2D" parent="Level/ChamberCollision" unique_id=310541168]
+position = Vector2(355, -543)
+rotation = -1.5627708
+scale = Vector2(0.9114401, 1.4068869)
+shape = SubResource("RectangleShape2D_2o3no")
+
+[node name="SideChamberCS2" type="CollisionShape2D" parent="Level/ChamberCollision" unique_id=1359221121]
+position = Vector2(433.00003, -605.99994)
+rotation = 0.0070863627
+shape = SubResource("RectangleShape2D_6qswj")
+
+[node name="CopperCollision" type="StaticBody2D" parent="Level" unique_id=1596882319]
+
+[node name="CopperChamberCS" type="CollisionShape2D" parent="Level/CopperCollision" unique_id=210169464]
+position = Vector2(431.94232, -926.8971)
+rotation = -1.5688154
+shape = SubResource("RectangleShape2D_jjoy5")
+
+[node name="CopperChamberCS2" type="CollisionShape2D" parent="Level/CopperCollision" unique_id=457425149]
+position = Vector2(666, -918.99994)
+rotation = -1.5688154
+shape = SubResource("RectangleShape2D_jjoy5")
+
+[node name="CopperChamberCS3" type="CollisionShape2D" parent="Level/CopperCollision" unique_id=1614478078]
+position = Vector2(472.46704, -1015.52985)
+rotation = -1.563176
+scale = Vector2(0.11432607, -18.263369)
+shape = SubResource("RectangleShape2D_jjoy5")
+
+[node name="CopperChamberCS4" type="CollisionShape2D" parent="Level/CopperCollision" unique_id=374582901]
+position = Vector2(623, -1016)
+rotation = -1.563176
+scale = Vector2(0.1150413, -18.263845)
+shape = SubResource("RectangleShape2D_jjoy5")
+
+[node name="BrickCollision" type="StaticBody2D" parent="Level" unique_id=663982873]
+
+[node name="BrickLedgeCS" type="CollisionShape2D" parent="Level/BrickCollision" unique_id=1019207305]
+position = Vector2(414, -285)
+shape = SubResource("RectangleShape2D_fc45k")
+
+[node name="BrickLedgeCS2" type="CollisionShape2D" parent="Level/BrickCollision" unique_id=190934196]
+position = Vector2(243, -989)
+shape = SubResource("RectangleShape2D_fc45k")
+
+[node name="BrickLedgeCS3" type="CollisionShape2D" parent="Level/BrickCollision" unique_id=1662283967]
+position = Vector2(169, -450)
+shape = SubResource("RectangleShape2D_0pdy7")
+
+[node name="BrickLedgeCS4" type="CollisionShape2D" parent="Level/BrickCollision" unique_id=1156561500]
+position = Vector2(77, -781)
+shape = SubResource("RectangleShape2D_0pdy7")
+
+[node name="BrickLedgeCS5" type="CollisionShape2D" parent="Level/BrickCollision" unique_id=2100165468]
+position = Vector2(-106, -924)
+shape = SubResource("RectangleShape2D_0pdy7")
+
+[node name="StaircaseCollision" type="StaticBody2D" parent="." unique_id=1241293155]
+
+[node name="Stair1" type="CollisionShape2D" parent="StaircaseCollision" unique_id=1298871272]
+position = Vector2(132, -121)
+shape = SubResource("RectangleShape2D_c5uyi")
+
+[node name="Stair2" type="CollisionShape2D" parent="StaircaseCollision" unique_id=685794643]
+position = Vector2(181, -156)
+shape = SubResource("RectangleShape2D_c5uyi")
+
+[node name="Stair3" type="CollisionShape2D" parent="StaircaseCollision" unique_id=2104981350]
+position = Vector2(225, -196)
+shape = SubResource("RectangleShape2D_c5uyi")
+
+[node name="Stair4" type="CollisionShape2D" parent="StaircaseCollision" unique_id=1416525520]
+position = Vector2(630, -386)
+shape = SubResource("RectangleShape2D_c5uyi")
+
+[node name="Stair5" type="CollisionShape2D" parent="StaircaseCollision" unique_id=2096293340]
+position = Vector2(675, -405)
+shape = SubResource("RectangleShape2D_c5uyi")
+
+[node name="Stair6" type="CollisionShape2D" parent="StaircaseCollision" unique_id=1569336267]
+position = Vector2(710, -427)
+shape = SubResource("RectangleShape2D_c5uyi")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1350907718]
 
@@ -384,6 +555,10 @@ theme_override_styles/normal = SubResource("StyleBoxFlat_dddgp")
 text = "Pause"
 
 [node name="PauseOverlay" parent="UI" unique_id=1751710815 instance=ExtResource("7_d834f")]
+offset_left = 1.0
+offset_top = 3.0
+offset_right = 1.0
+offset_bottom = 3.0
 
 [node name="LevelBoundaries" type="StaticBody2D" parent="." unique_id=54676429]
 
