@@ -322,7 +322,7 @@ polygon = PackedVector2Array(3, 53, 86, 29, 153, -113, 182, -469, 229, -965, 246
 [node name="CollisionPolygon2D2" type="CollisionPolygon2D" parent="Level/Greybox" unique_id=216377829]
 position = Vector2(4926, 547)
 scale = Vector2(1.3080178, 0.7213885)
-polygon = PackedVector2Array(3, 53, 86, 29, 153, -113, 197.24487, -322.98828, 325.6836, -331.30557, 351, -125, 395, 23, 505, 56)
+polygon = PackedVector2Array(3, 53, 86, 29, 153, -113, 197.24487, -322.98828, 325.6836, -331.30557, 351, -125, 395, 23, 448.77075, 55.44861)
 
 [node name="CollisionPolygon2D3" type="CollisionPolygon2D" parent="Level/Greybox" unique_id=490267778]
 position = Vector2(5647.0005, 789.99994)
