@@ -16,6 +16,7 @@ script = ExtResource("1_cfnt1")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=1251813329]
 shape = SubResource("CapsuleShape2D_s6i07")
+debug_color = Color(1, 1, 1, 0)
 
 [node name="HopTimer" type="Timer" parent="." unique_id=151681034]
 wait_time = 2.0
@@ -26,18 +27,21 @@ autostart = true
 [node name="RightShape" type="CollisionShape2D" parent="RightDetector" unique_id=1756859087]
 position = Vector2(20, 0)
 shape = SubResource("RectangleShape2D_a3us0")
+debug_color = Color(1, 1, 1, 0)
 
 [node name="LeftDetector" type="Area2D" parent="." unique_id=571161897]
 
 [node name="LeftShape" type="CollisionShape2D" parent="LeftDetector" unique_id=1810426685]
 position = Vector2(-20, 0)
 shape = SubResource("RectangleShape2D_bouo2")
+debug_color = Color(1, 1, 1, 0)
 
 [node name="Area2D" type="Area2D" parent="." unique_id=96735489]
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="Area2D" unique_id=945054886]
 scale = Vector2(1.4, 1.4)
 shape = SubResource("CapsuleShape2D_s6i07")
+debug_color = Color(1, 1, 1, 0)
 
 [node name="Pet" type="Sprite2D" parent="." unique_id=506356607]
 texture_filter = 1

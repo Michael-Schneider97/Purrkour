@@ -63,6 +63,9 @@ size = Vector2(1, 1516.5)
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_hlcmp"]
 size = Vector2(285.59375, 30.3125)
 
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7b8gp"]
+size = Vector2(25.595, 2000)
+
 [sub_resource type="StyleBoxFlat" id="StyleBoxFlat_fscrj"]
 bg_color = Color(0.6784314, 0.3529412, 0.30980393, 1)
 border_width_left = 5
@@ -229,6 +232,11 @@ position = Vector2(720.7969, 301)
 shape = SubResource("RectangleShape2D_hlcmp")
 one_way_collision = true
 debug_color = Color(0.26666668, 0.13333334, 0, 1)
+
+[node name="CollisionShape2D15" type="CollisionShape2D" parent="Level/StaticBody2D" unique_id=752200647]
+position = Vector2(-133, 27)
+shape = SubResource("RectangleShape2D_7b8gp")
+debug_color = Color(0, 0, 0, 1)
 
 [node name="Camera2D" type="Camera2D" parent="Level" unique_id=1627106004]
 

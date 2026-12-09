@@ -12,6 +12,7 @@ script = ExtResource("1_cj4by")
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1762081919]
 position = Vector2(19.822266, 20.200264)
 shape = SubResource("RectangleShape2D_126ht")
+debug_color = Color(1, 1, 1, 0)
 
 [node name="ColorRect" type="ColorRect" parent="." unique_id=409397345]
 offset_right = 40.0
