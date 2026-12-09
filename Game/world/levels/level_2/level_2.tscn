@@ -3179,7 +3179,6 @@ shape = SubResource("RectangleShape2D_21xr8")
 
 [node name="CollisionShape2D10" type="CollisionShape2D" parent="Level/Greybox" unique_id=1194529679]
 position = Vector2(1240.5165, -990.65454)
-rotation = 3.1409829
 scale = Vector2(1.8855045, 1.8855053)
 skew = -0.0005528927
 shape = SubResource("RectangleShape2D_fm2kd")
@@ -3283,7 +3282,7 @@ position = Vector2(1309, -797)
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet4" unique_id=453549584]
 position = Vector2(4.5, -6.0000153)
-scale = Vector2(1.453125, 1.4687505)
+scale = Vector2(0.989, 1)
 texture = ExtResource("10_oehme")
 
 [node name="UI" type="CanvasLayer" parent="." unique_id=1559883579]

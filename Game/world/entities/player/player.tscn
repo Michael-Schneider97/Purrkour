@@ -115,6 +115,7 @@ animations = [{
 }]
 
 [node name="Player" type="CharacterBody2D" unique_id=261734559]
+safe_margin = 0.5
 script = ExtResource("1_4dfyj")
 
 [node name="CollisionShape2D4" type="CollisionShape2D" parent="." unique_id=804036889]
