@@ -78,28 +78,24 @@ color = Color(0.3254902, 0.039215688, 0.0627451, 1)
 
 [node name="Pet1" parent="Level" unique_id=1264480536 instance=ExtResource("2_d834f")]
 position = Vector2(476, -473)
-rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet1" unique_id=1766869878]
 texture = ExtResource("4_28oow")
 
 [node name="Pet2" parent="Level" unique_id=1384146370 instance=ExtResource("2_d834f")]
 position = Vector2(-50, -340)
-rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet2" unique_id=452995960]
 texture = ExtResource("4_28oow")
 
 [node name="Pet3" parent="Level" unique_id=666016255 instance=ExtResource("2_d834f")]
 position = Vector2(550, -850)
-rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet3" unique_id=1627588348]
 texture = ExtResource("4_28oow")
 
 [node name="Pet4" parent="Level" unique_id=714213986 instance=ExtResource("2_d834f")]
 position = Vector2(-100, -645)
-rescue_sound = ExtResource("11_2u33g")
 
 [node name="Sprite2D" type="Sprite2D" parent="Level/Pet4" unique_id=282019396]
 texture = ExtResource("4_28oow")
